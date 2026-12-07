@@ -1,0 +1,15 @@
+# Konfigurasi lokal dengan kredensial database pribadi
+config/config.php
+
+# File sistem operasi & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# File log & environment lokal
+*.log
+.env
